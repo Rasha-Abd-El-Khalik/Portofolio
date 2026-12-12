@@ -1,667 +1,77 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rasha Abd El Khalik — AI Engineer & Data Analyst</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rasha Abd El Khalik | AI Engineer &amp; Data Analyst</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #090A0F;
-    --surface: #13151D;
-    --surface-border: #222634;
-    --text-main: #F3F4F6;
-    --text-muted: #9CA3AF;
-    --accent: #6366F1;
-    --accent-glow: rgba(99, 102, 241, 0.15);
-    --teal: #14B8A6;
-    --font-sans: 'Plus Jakarta Sans', sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
-  }
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:#F6F4FF;color:#1D1833;font:400 16px/1.65 'DM Sans',sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{max-width:1120px;margin:auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:22px;font-weight:600}nav div{display:flex;gap:20px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-top:60px;padding-bottom:80px}
+.me{display:flex;align-items:center;gap:14px;font-weight:600;margin-bottom:22px}
+.av{width:76px;height:76px;border-radius:50%;border:4px solid #fff;box-shadow:0 8px 24px #3F5E5440;background:#3F5E54;color:#fff;display:grid;place-items:center;position:relative;overflow:hidden;font:800 22px Sora}
+.av img{position:absolute;width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(36px,5vw,60px);letter-spacing:-.03em}.hero p{margin:20px 0 26px;max-width:48ch;font-size:18px}
+.btn{display:inline-block;background:var(--c,#1D1833);color:#fff;padding:11px 22px;border-radius:12px;font-weight:600;margin:0 8px 8px 0;transition:transform .2s}.btn:hover{transform:translateY(-3px)}
+.alt{background:#fff;color:#1D1833;box-shadow:0 4px 16px #0001}
+.stack{position:relative;height:410px}
+.stack img{position:absolute;width:82%;border-radius:14px;border:6px solid #fff;box-shadow:0 24px 50px #2a1c6b35;transition:transform .3s}
+.stack img:nth-child(1){top:0;left:0;transform:rotate(-7deg)}.stack img:nth-child(2){top:95px;right:0;transform:rotate(5deg)}.stack img:nth-child(3){top:200px;left:6%;transform:rotate(-2deg)}
+.stack img:hover{z-index:2;transform:scale(1.07)}
+.head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:30px}h2{font-size:34px}
+.tabs button{font:600 15px 'DM Sans';border:0;background:#fff;color:#1D1833;padding:10px 20px;border-radius:30px;margin-right:6px;cursor:pointer}.tabs button.on{background:#1D1833;color:#fff}
+article{display:grid;grid-template-columns:1.25fr 1fr;background:#fff;border-radius:26px;overflow:hidden;margin-bottom:34px;box-shadow:0 14px 40px #2a1c6b14}
+article[hidden]{display:none}
+.vis{background:var(--c);padding:30px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.frame{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 18px 36px #0004}.bar{display:flex;gap:6px;padding:9px 12px}.bar u{width:9px;height:9px;border-radius:50%;background:#d5d2e3}
+.main{width:100%;aspect-ratio:16/10;object-fit:contain;background:#f4f4f8;cursor:zoom-in}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:14px}.thumbs button{border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:pointer;background:none}.thumbs button:hover,.thumbs button:focus-visible{border-color:#fff}
+.txt{padding:36px}.badge{color:var(--c);font-weight:600}.txt h3{font-size:26px;margin:6px 0 12px}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}li{border:1.5px solid color-mix(in srgb,var(--c) 40%,#fff);border-radius:8px;padding:3px 11px;font-size:14px}
+.flow{display:flex;flex-direction:column;align-items:center;gap:8px;color:#fff;font-style:normal}.flow div{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.flow span{background:#fff;color:#1D1833;padding:11px 18px;border-radius:12px;font-weight:600;box-shadow:0 8px 18px #0003}.flow i{font-style:normal;font-size:20px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:24px 0 60px}.skills div{background:#fff;border-top:8px solid var(--c);border-radius:18px;padding:24px}
+.edu{background:#FFE27A;border-radius:22px;padding:30px;margin-bottom:60px}
+footer{background:#1D1833;color:#fff;text-align:center;padding:60px 22px}footer a.btn{background:#3F5E54;margin-top:20px}
+dialog{margin:auto;border:0;background:none;max-width:96vw}dialog img{max-height:92vh;border-radius:10px}dialog::backdrop{background:#000c}
+@media(max-width:820px){.hero,article,.skills{grid-template-columns:minmax(0,1fr)}.stack{height:300px}.stack img:nth-child(2){top:65px}.stack img:nth-child(3){top:135px}.vis{padding:18px}.txt{padding:24px}}
 
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    background: var(--bg);
-    color: var(--text-main);
-    font-family: var(--font-sans);
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
+/* calm theme */
+body{background:#FAFAF8;color:#222;font-size:15px}
+h1{font-size:clamp(28px,3.2vw,38px);font-weight:600;letter-spacing:-.01em}h2{font-size:24px;font-weight:600}h3,.txt h3{font-size:19px;font-weight:600}
+.hero{padding-top:56px;padding-bottom:56px}.hero p{font-size:16px;color:#555}
+.btn{background:#3F5E54;border-radius:8px;padding:9px 18px;font-size:14px}.btn:hover{transform:none;opacity:.88}.alt{background:#fff;color:#222;box-shadow:none;border:1px solid #ddd}
+.av{box-shadow:none}
+.stack{height:auto}.stack img{position:static;width:100%;transform:none!important;border:1px solid #e4e4e0;box-shadow:0 10px 30px #0000000f}.stack img+img{display:none}
+.tabs button{background:none;font-size:14px;padding:7px 16px;border:1px solid #ddd}.tabs button.on{background:#222;color:#fff}
+article{border:1px solid #e6e6e2;border-radius:14px;box-shadow:none;margin-bottom:24px}
+.vis{background:#EFF1EE;padding:22px}.frame{box-shadow:none;border:1px solid #ddd;border-radius:8px}.thumbs button:hover,.thumbs button:focus-visible{border-color:#3F5E54}
+.txt{padding:28px}.badge{font-size:13px}li{border:1px solid #ddd;font-size:13px}
+.flow{color:#777}.flow span{box-shadow:none;border:1px solid #ddd;font-size:14px;font-weight:400;padding:8px 14px;border-radius:8px}
+.skills div{border:1px solid #e6e6e2;border-radius:12px}
+.edu{background:none;border-top:1px solid #ddd;border-radius:0;padding:28px 0}
+footer{background:#222;padding:44px 22px}footer a.btn{background:#3F5E54}
 
-  a { color: inherit; text-decoration: none; }
-  
-  .container {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 20px;
-  }
-
-  /* NAV */
-  header {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    background: rgba(9, 10, 15, 0.9);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--surface-border);
-    z-index: 100;
-  }
-  .nav-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    height: 70px;
-  }
-  .logo {
-    font-family: var(--font-mono);
-    font-size: 13px;
-    color: var(--text-muted);
-  }
-  .logo span { color: var(--accent); }
-  .nav-links {
-    display: flex;
-    gap: 20px;
-    list-style: none;
-    font-size: 13.5px;
-    font-family: var(--font-mono);
-  }
-  .nav-links a:hover { color: var(--accent); }
-  .nav-right {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .social-icon {
-    color: var(--text-muted);
-    font-size: 13.5px;
-    font-family: var(--font-mono);
-    transition: color 0.2s;
-  }
-  .social-icon:hover { color: var(--teal); }
-  .btn-contact {
-    font-family: var(--font-mono);
-    font-size: 12.5px;
-    background: var(--accent);
-    color: #fff;
-    padding: 8px 14px;
-    border-radius: 6px;
-    transition: opacity 0.2s;
-  }
-  .btn-contact:hover { opacity: 0.9; }
-
-  /* HERO */
-  .hero {
-    padding: 130px 0 60px;
-    display: grid;
-    grid-template-columns: 1fr 360px;
-    gap: 36px;
-    align-items: center;
-  }
-  .badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-family: var(--font-mono);
-    font-size: 11.5px;
-    color: var(--teal);
-    background: rgba(20, 184, 166, 0.1);
-    padding: 6px 12px;
-    border-radius: 20px;
-    border: 1px solid rgba(20, 184, 166, 0.2);
-    margin-bottom: 20px;
-  }
-  .badge::before {
-    content: ""; width: 6px; height: 6px; border-radius: 50%;
-    background: var(--teal);
-    box-shadow: 0 0 8px var(--teal);
-  }
-  h1 {
-    font-size: clamp(32px, 4.5vw, 52px);
-    font-weight: 700;
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    margin-bottom: 16px;
-  }
-  h1 span {
-    background: linear-gradient(135deg, var(--accent), var(--teal));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-  }
-  .hero-desc {
-    font-size: 15px;
-    color: var(--text-muted);
-    max-width: 520px;
-    margin-bottom: 24px;
-  }
-  .hero-btns {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-  .btn-primary, .btn-secondary {
-    font-family: var(--font-mono);
-    font-size: 12.5px;
-    padding: 10px 16px;
-    border-radius: 8px;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    transition: all 0.2s;
-  }
-  .btn-primary {
-    background: var(--text-main);
-    color: var(--bg);
-    font-weight: 600;
-  }
-  .btn-primary:hover { background: var(--text-muted); }
-  .btn-secondary {
-    background: var(--surface);
-    color: var(--text-main);
-    border: 1px solid var(--surface-border);
-  }
-  .btn-secondary:hover { border-color: var(--accent); }
-
-  /* PROFILE CARD */
-  .profile-card {
-    background: var(--surface);
-    border: 1px solid var(--surface-border);
-    border-radius: 16px;
-    padding: 22px;
-    text-align: center;
-  }
-  .avatar-container {
-    width: 84px;
-    height: 84px;
-    margin: 0 auto 14px;
-    border-radius: 50%;
-    overflow: hidden;
-    border: 2px solid var(--accent);
-    background: #1e2230;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .avatar-container img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-  .profile-card h3 {
-    font-size: 15px;
-    font-weight: 600;
-    margin-bottom: 4px;
-  }
-  .profile-role {
-    font-family: var(--font-mono);
-    font-size: 11.5px;
-    color: var(--teal);
-    margin-bottom: 16px;
-  }
-  .stat-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 9px 0;
-    border-bottom: 1px solid var(--surface-border);
-    font-size: 13px;
-    text-align: left;
-  }
-  .stat-row:last-child { border-bottom: none; }
-  .stat-row span:last-child {
-    font-family: var(--font-mono);
-    color: var(--teal);
-    font-weight: 600;
-  }
-
-  /* SECTIONS */
-  section { padding: 50px 0; }
-  .section-title {
-    font-size: 22px;
-    font-weight: 700;
-    margin-bottom: 24px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .section-title span {
-    font-family: var(--font-mono);
-    font-size: 13px;
-    color: var(--accent);
-  }
-
-  /* PROJECTS GRID */
-  .projects-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-  .project-card {
-    background: var(--surface);
-    border: 1px solid var(--surface-border);
-    border-radius: 16px;
-    padding: 24px;
-    transition: border-color 0.2s;
-  }
-  .project-card:hover {
-    border-color: var(--accent);
-  }
-  .project-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 10px;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .project-title {
-    font-size: 20px;
-    font-weight: 700;
-  }
-  .project-meta-badges {
-    display: flex;
-    gap: 8px;
-    align-items: center;
-  }
-  .project-badge {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    background: var(--accent-glow);
-    color: var(--accent);
-    padding: 4px 8px;
-    border-radius: 6px;
-  }
-  .github-link {
-    font-family: var(--font-mono);
-    font-size: 11.5px;
-    color: var(--teal);
-    border: 1px solid rgba(20, 184, 166, 0.3);
-    padding: 4px 8px;
-    border-radius: 6px;
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    transition: background 0.2s;
-  }
-  .github-link:hover {
-    background: rgba(20, 184, 166, 0.1);
-  }
-  .project-desc {
-    color: var(--text-muted);
-    font-size: 14px;
-    margin-bottom: 12px;
-    line-height: 1.55;
-  }
-  .project-highlights {
-    list-style: disc;
-    margin-left: 18px;
-    color: var(--text-muted);
-    font-size: 13.5px;
-    margin-bottom: 16px;
-  }
-  .project-highlights li {
-    margin-bottom: 4px;
-  }
-  .tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-  .tag {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    background: rgba(255,255,255,0.03);
-    border: 1px solid var(--surface-border);
-    padding: 4px 8px;
-    border-radius: 4px;
-    color: var(--text-muted);
-  }
-
-  /* SKILLS SECTION */
-  .skills-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 16px;
-  }
-  .skill-box {
-    background: var(--surface);
-    border: 1px solid var(--surface-border);
-    border-radius: 12px;
-    padding: 20px;
-  }
-  .skill-box h4 {
-    font-family: var(--font-mono);
-    font-size: 11.5px;
-    color: var(--teal);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    margin-bottom: 12px;
-  }
-
-  /* EDUCATION & FOOTER */
-  .edu-box {
-    background: var(--surface);
-    border: 1px solid var(--surface-border);
-    border-radius: 16px;
-    padding: 20px 24px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-  footer {
-    background: var(--surface);
-    border-top: 1px solid var(--surface-border);
-    padding: 40px 0;
-    margin-top: 50px;
-  }
-  .footer-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-  .footer-links {
-    display: flex;
-    gap: 14px;
-    font-family: var(--font-mono);
-    font-size: 12.5px;
-  }
-  .footer-links a:hover { color: var(--accent); }
-
-  /* RESPONSIVE MEDIA QUERIES FOR MOBILE */
-  @media(max-width: 820px) {
-    .hero {
-      grid-template-columns: 1fr;
-      padding-top: 100px;
-      gap: 24px;
-    }
-    .profile-card {
-      max-width: 100%;
-    }
-    .nav-links {
-      display: none; /* إخفاء الروابط في الموبايل للحفاظ على المساحة أو يمكن تبسيطها */
-    }
-    h1 {
-      font-size: 32px;
-    }
-  }
-</style>
-</head>
-<body>
-
-<header>
-  <div class="container nav-content">
-    <div class="logo">rasha<b>.</b>abdelkhalik</div>
-    <ul class="nav-links">
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#education">Education</a></li>
-    </ul>
-    <div class="nav-right">
-      <a href="https://www.linkedin.com/in/rasha-abd-el-khalik-462ba728b" target="_blank" class="social-icon">LinkedIn</a>
-      <a href="mailto:rashaabdelkhalik748@gmail.com" class="btn-contact">Let's Talk</a>
-    </div>
-  </div>
-</header>
-
-<main class="container">
-  <!-- HERO -->
-  <section class="hero">
-    <div>
-      <div class="badge">AI Engineer & Data Analyst</div>
-      <h1>Building intelligent systems & <span>data-driven insights.</span></h1>
-      <p class="hero-desc">Computer Science graduate from Ain Shams University (Scientific Computing). I bridge the gap between heavy deep learning architectures (Transformers, RAG, NLP) and executive business intelligence (Power BI, BigQuery, Advanced Excel).</p>
-      <div class="hero-btns">
-        <a href="#projects" class="btn-primary">Explore Projects</a>
-        <a href="https://github.com/Rasha-Abd-El-Khalik" target="_blank" class="btn-secondary">GitHub</a>
-        <a href="https://www.linkedin.com/in/rasha-abd-el-khalik-462ba728b" target="_blank" class="btn-secondary">LinkedIn</a>
-      </div>
-    </div>
-    
-    <!-- PROFILE CARD WITH PHOTO -->
-    <div class="profile-card">
-      <div class="avatar-container">
-        <img src="https://media.licdn.com/dms/image/v2/D4E03AQHPvrlT3yj_qA/profile-displayphoto-crop_800_800/B4EaBCigIvGwAI-/0/1787822740062?e=1789603200&v=beta&t=NVkkpE6X94wrJs_3UrwmKTR5yV4MW_hmOOhOQ6ay29Y" alt="Rasha Abd El Khalik">
-      </div>
-      <h3>Rasha Abd El Khalik</h3>
-      <div class="profile-role">AI Engineer & Data Analyst</div>
-      
-      <div class="stat-row">
-        <span>Degree</span>
-        <span>B.Sc. CS</span>
-      </div>
-      <div class="stat-row">
-        <span>GPA</span>
-        <span>3.374 / 4.00</span>
-      </div>
-      <div class="stat-row">
-        <span>Graduation Project</span>
-        <span>AceMock (Grade A+)</span>
-      </div>
-      <div class="stat-row">
-        <span>Contact</span>
-        <span>rashaabdelkhalik748@gmail.com</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="section-title"><span>01 /</span> Featured Projects & Case Studies</div>
-    <div class="projects-grid">
-      
-      <!-- AceMock -->
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-title">AceMock – AI-Powered Technical Interview Platform</div>
-          <div class="project-meta-badges">
-            <span class="project-badge">Graduation Project (A+)</span>
-            <a href="https://github.com/Dareen-Housam/AceMock" target="_blank" class="github-link">GitHub ↗</a>
-          </div>
-        </div>
-        <p class="project-desc">An end-to-end intelligent hiring platform designed to simulate real technical interviews, evaluate CVs, and offer robust candidate analytics for recruiters.</p>
-        <ul class="project-highlights">
-          <li>Implemented AI-driven resume matching against job descriptions to estimate compatibility scores and spot missing technical skills.</li>
-          <li>Engineered technical assessment modules with adaptive question generation across coding challenges and open-ended questions.</li>
-          <li>Integrated RAG-powered assistants and multimodal soft skills evaluation dashboards.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Python</span>
-          <span class="tag">PyTorch</span>
-          <span class="tag">FastAPI</span>
-          <span class="tag">RAG Systems</span>
-          <span class="tag">LLMs</span>
-        </div>
-      </div>
-
-      <!-- TheLook E-Commerce -->
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-title">TheLook E-Commerce Executive Intelligence Platform</div>
-          <div class="project-meta-badges">
-            <span class="project-badge">Data Analytics & BI</span>
-            <a href="https://github.com/Rasha-Abd-El-Khalik/TheLook-E-Commerce" target="_blank" class="github-link">GitHub ↗</a>
-          </div>
-        </div>
-        <p class="project-desc">A comprehensive 5-page executive intelligence platform tracking supply chain logistics, customer behavior, and inventory management for 70K+ users.</p>
-        <ul class="project-highlights">
-          <li>Extracted and transformed raw data using Advanced SQL (CTEs, Custom Views) inside Google BigQuery.</li>
-          <li>Modeled data using a Star Schema and developed robust DAX measures in Power BI for time-intelligence KPIs.</li>
-          <li>Conducted hypothesis testing proving order returns stem from product defects rather than shipping delays.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Google BigQuery</span>
-          <span class="tag">Power BI</span>
-          <span class="tag">Advanced SQL</span>
-          <span class="tag">Star Schema</span>
-          <span class="tag">Hypothesis Testing</span>
-        </div>
-      </div>
-
-      <!-- Tashkhees -->
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-title">Tashkhees – Arabic Medical QA System</div>
-          <div class="project-meta-badges">
-            <span class="project-badge">NTI Training</span>
-            <a href="https://github.com/Rasha-Abd-El-Khalik/Tashkhees" target="_blank" class="github-link">GitHub ↗</a>
-          </div>
-        </div>
-        <p class="project-desc">An end-to-end Arabic medical assistant capable of answering specialized health inquiries through scraped proprietary knowledge bases.</p>
-        <ul class="project-highlights">
-          <li>Handled complete web scraping pipelines and dataset collection from scratch to construct a medical reference base.</li>
-          <li>Implemented a smart confidence-threshold mechanism routing low-confidence transformer predictions to dynamic LLM querying.</li>
-          <li>Integrated support for both voice and text interactions.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Transformers</span>
-          <span class="tag">Web Scraping</span>
-          <span class="tag">Prompt Engineering</span>
-          <span class="tag">Speech Integration</span>
-        </div>
-      </div>
-
-      <!-- Banking Dashboard -->
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-title">Banking & Customer Transaction Dashboard</div>
-          <div class="project-meta-badges">
-            <span class="project-badge">Advanced Excel BI</span>
-            <a href="https://github.com/Rasha-Abd-El-Khalik" target="_blank" class="github-link">GitHub ↗</a>
-          </div>
-        </div>
-        <p class="project-desc">An interactive Excel workbook evaluating branch performance metrics, revenue margins, customer profiles, and investment distributions.</p>
-        <ul class="project-highlights">
-          <li>Performed end-to-end data cleaning, structuring, and multi-variable financial calculations.</li>
-          <li>Built dynamic PivotTables, PivotCharts, and interactive Slicers (Branch ID, Region, Account Type) for streamlined executive reviews.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Advanced Excel</span>
-          <span class="tag">PivotTables & Charts</span>
-          <span class="tag">Slicers</span>
-          <span class="tag">Financial Data Modeling</span>
-        </div>
-      </div>
-
-      <!-- Ruby Assistant -->
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-title">Ruby Programming Assistant (RAG System)</div>
-          <div class="project-meta-badges">
-            <span class="project-badge">RAG Architecture</span>
-            <a href="https://github.com/Rasha-Abd-El-Khalik/ruby-book-assistant" target="_blank" class="github-link">GitHub ↗</a>
-          </div>
-        </div>
-        <p class="project-desc">A specialized assistant built to teach and assist developers with Ruby syntax, recursion, and core programming paradigms using natural language.</p>
-        <ul class="project-highlights">
-          <li>Combined vector semantic retrieval with large language models to deliver accurate, context-aware programming assistance.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Python</span>
-          <span class="tag">RAG</span>
-          <span class="tag">Pinecone</span>
-          <span class="tag">Semantic Search</span>
-        </div>
-      </div>
-
-      <!-- Multi-Class Review Analysis -->
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-title">Multi-Class Review Sentiment Analysis</div>
-          <div class="project-meta-badges">
-            <span class="project-badge">1st Place — ASU Kaggle</span>
-            <a href="https://github.com/Rasha-Abd-El-Khalik/Neural-Network-2026" target="_blank" class="github-link">GitHub ↗</a>
-          </div>
-        </div>
-        <p class="project-desc">Secured 1st place among all university teams in the Ain Shams University Neural Networks Kaggle Competition.</p>
-        <ul class="project-highlights">
-          <li>Constructed a robust NLP cleaning pipeline and hybrid embedding strategy (GloVe, FastText, RoBERTa representations).</li>
-          <li>Trained heavy transformer backbones (`DeBERTa-v3-large` & `RoBERTa-large`) combined with BiGRU, Attention, and LLRD.</li>
-          <li>Employed advanced ensembling via weighted probability averaging and a Logistic Regression meta-learner stacking model.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">PyTorch</span>
-          <span class="tag">DeBERTa / RoBERTa</span>
-          <span class="tag">Ensemble Stacking</span>
-          <span class="tag">Kaggle Winner</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="section-title"><span>02 /</span> Technical Stack</div>
-    <div class="skills-container">
-      <div class="skill-box">
-        <h4>AI & Machine Learning</h4>
-        <div class="tags" style="margin-top: 10px;">
-          <span class="tag">Deep Learning</span>
-          <span class="tag">Transformers</span>
-          <span class="tag">NLP</span>
-          <span class="tag">Computer Vision</span>
-          <span class="tag">RAG Systems</span>
-          <span class="tag">Prompt Engineering</span>
-        </div>
-      </div>
-      <div class="skill-box">
-        <h4>Data Analytics & BI</h4>
-        <div class="tags" style="margin-top: 10px;">
-          <span class="tag">Power BI</span>
-          <span class="tag">Google BigQuery</span>
-          <span class="tag">Advanced Excel</span>
-          <span class="tag">SQL / CTEs</span>
-          <span class="tag">Star Schema</span>
-          <span class="tag">ETL Pipelines</span>
-        </div>
-      </div>
-      <div class="skill-box">
-        <h4>Frameworks & Tools</h4>
-        <div class="tags" style="margin-top: 10px;">
-          <span class="tag">Python</span>
-          <span class="tag">PyTorch</span>
-          <span class="tag">Hugging Face</span>
-          <span class="tag">FastAPI</span>
-          <span class="tag">Git & GitHub</span>
-          <span class="tag">Docker</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="section-title"><span>03 /</span> Education</div>
-    <div class="edu-box">
-      <div>
-        <h4 style="font-size: 15px; font-weight: 600; margin-bottom: 2px;">B.Sc. in Computer Science (Scientific Computing Department)</h4>
-        <p style="font-size: 13.5px; color: var(--text-muted);">Ain Shams University, Cairo, Egypt · Sep 2022 – Jul 2026</p>
-      </div>
-      <div style="font-family: var(--font-mono); font-size: 17px; color: var(--teal); font-weight: 700;">
-        GPA: 3.374 / 4.00
-      </div>
-    </div>
-  </section>
+.school{border-left:3px solid #3F5E54;padding:4px 0 4px 16px;margin-bottom:22px}
+article:has(.flow){grid-template-columns:1.5fr 1fr}article:has(.flow) .vis{order:2}
+@media(max-width:700px){article:has(.flow){grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<nav class="w"><a href="#">Rasha Abd El Khalik</a><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header class="w hero"><div><div class="me"><span class="av">RA<img src="photo.jpg" alt="Rasha" onerror="this.remove()"></span>AI Engineer and Data Analyst</div>
+<div class="school"><strong>B.Sc. in Computer Science</strong><br>Scientific Computing Department<br>Ain Shams University, Cairo (2022 – 2026)<br>GPA 3.374 / 4.00 (B+)</div>
+<h1>I build AI apps and make data make sense.</h1><p>Working with NLP, RAG, deep learning, SQL and Power BI.</p>
+<a class="btn" href="#work">See my work</a><a class="btn alt" href="https://github.com/Rasha-Abd-El-Khalik" target="_blank" rel="noopener">GitHub</a><a class="btn alt" href="https://www.linkedin.com/in/rasha-abd-el-khalik-462ba728b" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="stack"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/Lending-Club/main/Screenshots/Overview.jpg" alt="Lending Club dashboard"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/TheLook-E-Commerce/main/Screenshots/User.jpg" alt="TheLook dashboard"><img src="https://raw.githubusercontent.com/Dareen-Housam/AceMock/main/frontend/src/Assets/hero-light.png" alt="AceMock artwork" style="width:46%"></div></header>
+<main class="w"><section id="work"><div class="head"><h2>Selected work</h2><div class="tabs"><button class="on" data-f="all">All</button><button data-f="ai">AI</button><button data-f="data">Data</button></div></div><article data-k="ai" style="--c:#3F5E54"><div class="vis"><div class="frame"><div class="bar"><u></u><u></u><u></u></div><img class="main" src="https://raw.githubusercontent.com/Dareen-Housam/AceMock/main/frontend/src/Assets/hero-light.png" alt="AceMock" loading="lazy"></div></div><div class="txt"><p class="badge">Graduation project, A+</p><h3>AceMock</h3><p>An AI interview platform: CV to job matching, adaptive technical interviews, automated evaluation, a RAG assistant and recruiter leaderboards.</p><ul><li>Python</li><li>PyTorch</li><li>FastAPI</li><li>LLMs</li><li>RAG</li></ul><a class="btn" href="https://github.com/Dareen-Housam/AceMock" target="_blank" rel="noopener">View code on GitHub</a></div></article><article data-k="ai" style="--c:#3F5E54"><div class="vis"><div class="flow"><div><span>Customer review</span></div><i>↓</i><div><span>DeBERTa-v3-large</span><span>RoBERTa-large</span></div><i>↓</i><div><span>Weighted ensemble and stacking</span></div><i>↓</i><div><span>Sentiment class</span></div></div></div><div class="txt"><p class="badge">1st place, department Kaggle competition</p><h3>Multi-class review analysis</h3><p>Transformer ensemble that classifies the sentiment of customer reviews.</p><ul><li>PyTorch</li><li>Hugging Face</li><li>NLP</li></ul><a class="btn" href="https://github.com/Rasha-Abd-El-Khalik/Neural-Network-2026" target="_blank" rel="noopener">View code on GitHub</a></div></article><article data-k="ai" style="--c:#3F5E54"><div class="vis"><div class="flow"><div><span>Your Ruby question</span></div><i>↓</i><div><span>Semantic retrieval</span></div><i>↓</i><div><span>LLM</span></div><i>↓</i><div><span>Explained answer</span></div></div></div><div class="txt"><p class="badge">RAG application</p><h3>Ruby programming assistant</h3><p>Learn Ruby syntax, recursion and core concepts by asking in natural language.</p><ul><li>Python</li><li>Pinecone</li><li>RAG</li></ul><a class="btn" href="https://github.com/Rasha-Abd-El-Khalik/ruby-book-assistant" target="_blank" rel="noopener">View code on GitHub</a></div></article><article data-k="data" style="--c:#3F5E54"><div class="vis"><div class="frame"><div class="bar"><u></u><u></u><u></u></div><img class="main" src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/Lending-Club/main/Screenshots/Overview.jpg" alt="Lending Club credit risk" loading="lazy"></div><div class="thumbs"><button aria-label="Show page 1"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/Lending-Club/main/Screenshots/Overview.jpg" alt="" loading="lazy"></button><button aria-label="Show page 2"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/Lending-Club/main/Screenshots/Risk%20by%20Grade.jpg" alt="" loading="lazy"></button><button aria-label="Show page 3"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/Lending-Club/main/Screenshots/Borrowers.jpg" alt="" loading="lazy"></button><button aria-label="Show page 4"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/Lending-Club/main/Screenshots/Geography.jpg" alt="" loading="lazy"></button><button aria-label="Show page 5"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/Lending-Club/main/Screenshots/At-Risk%20Loans.jpg" alt="" loading="lazy"></button></div></div><div class="txt"><p class="badge">2.26M loans</p><h3>Lending Club credit risk</h3><p>Five-page dashboard plus a default-risk model. The riskiest tenth of test loans defaulted at 52.8%, the safest at 4.1%.</p><ul><li>Power BI</li><li>Python</li><li>LightGBM</li></ul><a class="btn" href="https://github.com/Rasha-Abd-El-Khalik/Lending-Club" target="_blank" rel="noopener">View code on GitHub</a></div></article><article data-k="data" style="--c:#3F5E54"><div class="vis"><div class="frame"><div class="bar"><u></u><u></u><u></u></div><img class="main" src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/TheLook-E-Commerce/main/Screenshots/User.jpg" alt="TheLook e-commerce" loading="lazy"></div><div class="thumbs"><button aria-label="Show page 1"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/TheLook-E-Commerce/main/Screenshots/User.jpg" alt="" loading="lazy"></button><button aria-label="Show page 2"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/TheLook-E-Commerce/main/Screenshots/Orders%26%20Revenue.jpg" alt="" loading="lazy"></button><button aria-label="Show page 3"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/TheLook-E-Commerce/main/Screenshots/Products.jpg" alt="" loading="lazy"></button><button aria-label="Show page 4"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/TheLook-E-Commerce/main/Screenshots/Inventory%20%26%20Distribution.jpg" alt="" loading="lazy"></button><button aria-label="Show page 5"><img src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/TheLook-E-Commerce/main/Screenshots/Logistics%20%26%20Delivery.jpg" alt="" loading="lazy"></button></div></div><div class="txt"><p class="badge">5 dashboard pages</p><h3>TheLook e-commerce</h3><p>Users, revenue, products, inventory and logistics in one executive dashboard.</p><ul><li>BigQuery</li><li>SQL</li><li>DAX</li><li>Star schema</li></ul><a class="btn" href="https://github.com/Rasha-Abd-El-Khalik/TheLook-E-Commerce" target="_blank" rel="noopener">View code on GitHub</a></div></article><article data-k="data" style="--c:#3F5E54"><div class="vis"><div class="frame"><div class="bar"><u></u><u></u><u></u></div><img class="main" src="https://raw.githubusercontent.com/Rasha-Abd-El-Khalik/Banking-and-Customer-Transaction-Analysis/main/Dashboard/Banking%20and%20Customer%20Transaction%20Data.png" alt="Banking and customer transactions" loading="lazy"></div></div><div class="txt"><p class="badge">Excel dashboard</p><h3>Banking and customer transactions</h3><p>Branch revenue and expenses, customer profiles, transactions and investments.</p><ul><li>Excel</li><li>PivotTables</li><li>PivotCharts</li></ul><a class="btn" href="https://github.com/Rasha-Abd-El-Khalik/Banking-and-Customer-Transaction-Analysis" target="_blank" rel="noopener">View code on GitHub</a></div></article></section>
+<section id="skills"><h2>Skills</h2><div class="skills"><div style="--c:#3F5E54"><h3>AI and machine learning</h3><ul><li>Deep Learning</li><li>NLP</li><li>Computer Vision</li><li>Transformers</li><li>LLMs</li><li>RAG</li></ul></div><div style="--c:#3F5E54"><h3>Data and BI</h3><ul><li>SQL</li><li>Power BI</li><li>DAX</li><li>BigQuery</li><li>Excel</li><li>ETL</li></ul></div><div style="--c:#3F5E54"><h3>Code and tools</h3><ul><li>Python</li><li>C++</li><li>Java</li><li>PyTorch</li><li>FastAPI</li><li>Git</li><li>Docker</li></ul></div></div></section>
 </main>
-
-<footer>
-  <div class="container footer-content">
-    <div>
-      <p style="font-weight: 600; margin-bottom: 2px;">Rasha Abd El Khalik</p>
-      <p style="color: var(--text-muted); font-size: 11.5px;">AI Engineer & Data Analyst · Al Qulyubia, Egypt</p>
-    </div>
-    <div class="footer-links">
-      <a href="mailto:rashaabdelkhalik748@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/rasha-abd-el-khalik-462ba728b" target="_blank">LinkedIn</a>
-      <a href="https://github.com/Rasha-Abd-El-Khalik" target="_blank">GitHub</a>
-    </div>
-  </div>
-</footer>
-
-</body>
-</html>
+<footer id="contact"><h2>Let’s work together</h2><p>Open to AI engineering and data analysis roles.</p><a class="btn" href="mailto:rashaabdelkhalik748@gmail.com">Email me</a></footer>
+<dialog><img alt="Enlarged screenshot"></dialog>
+<script>
+const d=document.querySelector('dialog');
+document.addEventListener('click',e=>{
+ const t=e.target.closest('.thumbs button'),f=e.target.closest('.tabs button');
+ if(t)t.closest('.vis').querySelector('.main').src=t.firstChild.src;
+ if(f){document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b==f));document.querySelectorAll('article').forEach(a=>a.hidden=f.dataset.f!='all'&&a.dataset.k!=f.dataset.f)}
+ if(e.target.matches('.main')){d.firstElementChild.src=e.target.src;d.showModal()}else if(d.contains(e.target))d.close();
+});
+</script></body></html>
